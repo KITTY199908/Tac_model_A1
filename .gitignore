@@ -1,0 +1,16 @@
+# MATLAB 自动保存与临时文件
+*.asv
+*.m~
+*.autosave
+*.slxc
+slprj/
+codegen/
+
+# 生成的数据文件（如果你需要上传 Q7.csv，请看下面说明）
+*.mat
+training_data_*.csv
+
+
+# 系统文件
+Thumbs.db
+.DS_Store
